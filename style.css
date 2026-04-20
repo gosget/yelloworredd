@@ -1,0 +1,14 @@
+#takimAra {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #2d2d2d;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+canvas {
+    max-height: 300px; /* Grafiğin çok devasa olmaması için */
+}
